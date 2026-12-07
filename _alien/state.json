@@ -1,0 +1,22 @@
+{
+   "args" : [
+      "root",
+      "_alien",
+      "meta_prop",
+      {}
+   ],
+   "install" : {
+      "download_rule" : "warn",
+      "mm" : {
+         "distname" : "Alien-FAISS"
+      },
+      "patch" : null,
+      "root" : "/usr/local/google/home/cjac/src/github/c9h/PDL/Alien-FAISS/_alien",
+      "stage" : "/usr/local/google/home/cjac/src/github/c9h/PDL/Alien-FAISS/blib/lib/auto/share/dist/Alien-FAISS"
+   },
+   "plugin_instance" : {},
+   "runtime" : {
+      "alien_build_version" : "2.88",
+      "install_type" : "system"
+   }
+}
