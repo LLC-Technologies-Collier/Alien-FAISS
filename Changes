@@ -1,5 +1,9 @@
 Revision history for Alien-FAISS
 
+0.015  2026-12-21
+        - Remove stale onnxruntime include probe paths from alienfile.
+        - Stop tracking stray build artifacts in git.
+
 0.014  2026-12-11
         - Wire Meta FAISS v1.9.0 CMake share build with TLS prereqs and document ALIEN_FAISS_VERSION in POD.
         - Trim filler wording in documentation.
